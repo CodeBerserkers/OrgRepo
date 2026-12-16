@@ -1,0 +1,13 @@
+## .NET
+bin/
+obj/
+*.user
+
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+
+## CodeQL
+*-database/
+*.sarif
