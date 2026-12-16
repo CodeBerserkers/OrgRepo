@@ -8,7 +8,7 @@
 using System.Diagnostics;
 using System.Security.Cryptography;
 using Microsoft.Data.SqlClient;
-
+using
 Console.WriteLine("CodeQL playground - .NET 10");
 
 if (args.Length == 0)
