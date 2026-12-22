@@ -9,6 +9,8 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Data.SqlClient" Version="2.1.7" />
+    		<PackageReference Include="MongoDB.Driver" Version="2.18.0" />
+
   </ItemGroup>
 
 </Project>
